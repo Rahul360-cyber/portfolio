@@ -594,7 +594,7 @@ status: 200</div>
               </div>
               <h3>Source-Aware Multi-Document RAG System</h3>
               <p>
-                Building a modular document-Q&A backend around persistent vector retrieval and explicit source attribution. The current pipeline handles PDF ingestion, page-aware metadata, embeddings, persistent Chroma storage, change detection and FastAPI responses with retrieval diagnostics.
+                Building a modular document-Q&A backend around persistent vector retrieval and explicit source attribution. The current pipeline handles PDF ingestion, page-aware metadata, embeddings, persistent Chroma storage, change detection and FastAPI responses with retrieval diagnostics. Advanced retrieval prototypes include BM25 + dense search with reciprocal rank fusion (RRF), cross-encoder reranking and query rewriting. Retrieval evaluation is now in progress: labelled query-to-chunk relevance sets, Precision@k, Recall@k, Hit@k and reciprocal rank. A reproducible benchmark against the Chroma collection and end-to-end integration tests are still pending.
               </p>
               <ul class="feature-list">
                 <li>PDF discovery and text extraction</li>
@@ -744,10 +744,10 @@ status: 200</div>
             <div class="roadmap-step"><div class="roadmap-index">01 / COMPLETED</div><b>FastAPI + auth</b><span>Modular routes, Pydantic, OAuth2/JWT, hashing and protected APIs.</span></div>
             <div class="roadmap-step"><div class="roadmap-index">02 / COMPLETED</div><b>PostgreSQL persistence</b><span>SQLModel CRUD migrated from SQLite to PostgreSQL.</span></div>
             <div class="roadmap-step"><div class="roadmap-index">03 / COMPLETED</div><b>Docker foundations</b><span>Docker / Compose workflow for backend service development.</span></div>
-            <div class="roadmap-step"><div class="roadmap-index">04 / ACTIVE</div><b>Advanced RAG</b><span>Source-aware retrieval, versioned ingestion and structure-aware chunking.</span></div>
-            <div class="roadmap-step"><div class="roadmap-index">05 / NEXT</div><b>Agent / MCP tooling</b><span>Tool-connected LLM workflows after the retrieval layer is solid.</span></div>
+            <div class="roadmap-step"><div class="roadmap-index">04 / ACTIVE</div><b>RAG evaluation</b><span>Hybrid retrieval prototypes; labelled relevance sets, ranking metrics and reproducible comparisons in development.</span></div>
+            <div class="roadmap-step"><div class="roadmap-index">05 / ACTIVE</div><b>Agent / MCP tooling</b><span>LangGraph control-flow tests passed; live tool execution and MCP integration still in development.</span></div>
           </div>
-          <div class="roadmap-note">Current RAG work is moving from fixed-size chunk boundaries toward structure- and section-aware chunking to preserve semantic context.</div>
+          <div class="roadmap-note">Current focus: validating advanced retrieval with actual indexed document IDs and learning evaluation and observability fundamentals. Next: compare retrieval strategies, test citation quality and instrument latency and errors.</div>
         </div>
       </div>
     </section>
